@@ -33,4 +33,5 @@ status=0
 run_one ../tb/tb_alu.v tb_alu || status=1
 run_one ../tb/tb_baseline.v tb_baseline || status=1
 run_one ../tb/tb_full.v tb_full || status=1
+run_one ../tb/tb_riscv_pipeline_cpu.v tb_riscv_pipeline_cpu || status=1
 exit $status

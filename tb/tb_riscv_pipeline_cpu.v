@@ -26,6 +26,18 @@ module tb_riscv_pipeline_cpu;
             uut.ID_stage.Register_File.regFile[3],
             uut.ID_stage.Register_File.regFile[5],
             uut.ID_stage.Register_File.regFile[8]);
+        if (uut.ID_stage.Register_File.regFile[1] !== 32'h5 ||
+            uut.ID_stage.Register_File.regFile[2] !== 32'h3 ||
+            uut.ID_stage.Register_File.regFile[3] !== 32'h8 ||
+            uut.ID_stage.Register_File.regFile[4] !== 32'h2 ||
+            uut.ID_stage.Register_File.regFile[5] !== 32'h28 ||
+            uut.ID_stage.Register_File.regFile[6] !== 32'h0 ||
+            uut.ID_stage.Register_File.regFile[7] !== 32'h7 ||
+            uut.ID_stage.Register_File.regFile[8] !== 32'h1) begin
+            $display("FAIL");
+            $fatal;
+        end
+        $display("ALL TESTS PASSED");
         $finish;
     end
 
